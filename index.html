@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delta Fruit Hunter</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#080b14;color:white;
+ font-family:Arial,sans-serif;
+}
+header{
+ padding:22px 7%;display:flex;
+ justify-content:space-between;align-items:center;
+ border-bottom:1px solid #252b3c;
+}
+.logo{font-size:21px;font-weight:bold;color:#8b7cff}
+nav a{color:#bbb;text-decoration:none;margin-left:18px}
+.hero{text-align:center;padding:85px 20px 65px}
+.tag{color:#9b8cff;font-size:13px;letter-spacing:2px}
+h1{font-size:42px;margin:18px 0}
+h1 span{color:#9685ff}
+.hero p{color:#a7adbd;line-height:1.7}
+button{
+ background:#7965ff;color:white;border:0;
+ padding:16px 25px;border-radius:10px;
+ font-size:16px;font-weight:bold;cursor:pointer;
+}
+button:active{transform:scale(.97)}
+.container{max-width:850px;margin:auto;padding:20px}
+.card{
+ background:#111725;border:1px solid #273047;
+ padding:25px;border-radius:15px;margin-bottom:20px;
+}
+.card h2{margin-top:0}
+.muted{color:#a5adbf;line-height:1.7}
+.status{color:#71dfa0}
+.code{
+ background:#080d18;padding:15px;
+ border-radius:9px;overflow-wrap:anywhere;
+ color:#b9afff;font-size:13px;margin:15px 0;
+}
+footer{text-align:center;color:#777;padding:35px}
+@media(max-width:500px){
+ header{padding:18px}
+ nav a{margin-left:8px;font-size:12px}
+ h1{font-size:34px}
+ .hero{padding-top:65px}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">⚡ DELTA FRUIT</div>
+ <nav>
+  <a href="#home">Главная</a>
+  <a href="#updates">Обновления</a>
+ </nav>
+</header>
+
+<section class="hero" id="home">
+ <div class="tag">BLOX FRUITS PROJECT</div>
+ <h1>DELTA <span>FRUIT HUNTER</span></h1>
+ <p>Наш собственный проект.<br>
+ Удобство, обновления и новые возможности.</p>
+ <button onclick="copyScript()">📋 Скопировать скрипт</button>
+ <p id="message"></p>
+</section>
+
+<div class="container">
+ <section class="card">
+  <h2>🌊 О проекте</h2>
+  <p class="muted">
+   Delta Fruit Hunter — наш проект для Blox Fruits.
+   Здесь будут публиковаться версии, обновления
+   и информация о развитии проекта.
+  </p>
+  <p class="status">● Проект создаётся</p>
+ </section>
+
+ <section class="card" id="updates">
+  <h2>📢 Последние обновления</h2>
+  <p class="muted">
+   Версия 1.0<br>
+   Создание официальной страницы проекта.
+  </p>
+  <p class="muted">Новые функции появятся в следующих обновлениях.</p>
+ </section>
+
+ <section class="card">
+  <h2>📌 Информация</h2>
+  <p class="muted">Название: Delta Fruit Hunter</p>
+  <p class="muted">Платформа: Roblox</p>
+  <p class="muted">Статус: Разработка</p>
+  <p class="muted">Разработчик: kenzo250418-prog</p>
+ </section>
+</div>
+
+<footer>
+ DELTA FRUIT HUNTER © 2026
+</footer>
+
+<script>
+function copyScript(){
+ const script='loadstring(game:HttpGet("https://raw.githubusercontent.com/kenzo250418-prog/Delta-Fruit-Hunter/main/DeltaFruitHunter.lua"))()';
+ navigator.clipboard.writeText(script).then(()=>{
+  document.getElementById('message').textContent='Скрипт скопирован!';
+ }).catch(()=>{
+  document.getElementById('message').textContent='Не удалось скопировать. Проверь настройки браузера.';
+ });
+}
+</script>
+</body>
+  </html>
+  
